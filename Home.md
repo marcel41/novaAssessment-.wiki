@@ -28,3 +28,7 @@ it is expected that it will take less than 24 hours
 ### Importants files: None.
 
 **Note: It is possible that the real time for understanding and solving tasks may vary overtime.**
+
+Update 4/02/2019
+Part1 and Part2 have been completed. 
+total time spent: 12hours
