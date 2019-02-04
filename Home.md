@@ -33,6 +33,6 @@ it is expected that it will take less than 24 hours
 
 * Part1 and Part2 have been completed. 
 
-* total time spent: 12 hours
+* total time spent: 12 - 24 hours
 
 * There is space for improvement 
